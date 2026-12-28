@@ -2,14 +2,15 @@
 
 [LinkedIn](https://www.linkedin.com/in/rowing0328/) · [Blog](https://dev-rowing.tistory.com)
 
-## How I Work
+## Tech Stack
 
-- I reproduce the problem first, then narrow down the cause with logs and metrics.
-- I prefer structures that separate roles and responsibilities, so that a change affects as little as possible.
-- I leave tests, documents, and deployment procedures that teammates can check again.
-- Before adopting a new technology, I check whether it can be observed and maintained in production.
-- I use AI tools to organize requirements, review implementation approaches, and fill gaps in test and deployment checklists.
-- Final decisions rest on evidence that can be checked again: code, logs, tests, and documents.
+| Area | Skills |
+|---|---|
+| AI | Large Language Models (LLM), MLOps, PyTorch, Computer Vision |
+| Backend | Python, FastAPI, Java, Spring Boot, Spring Framework, JPA |
+| Database | PostgreSQL, MariaDB |
+| Frontend & App | React, TypeScript, Flutter |
+| DevOps | Kubernetes, Docker, CI/CD, Jenkins, Prometheus, Grafana, LitmusChaos |
 
 ## Experience
 
@@ -22,7 +23,7 @@
 - Developed the server, web, and app of an LLM-based internal work support service
 - Developed a web-based 3D visualization tool and improved its large-file processing performance
 
-### 트리포스 | Software Engineer
+### TRIPHOS | Software Engineer
 
 `2025.06 ~ 2026.07`
 
